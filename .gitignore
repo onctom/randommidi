@@ -1,0 +1,25 @@
+# JUCE project files
+*.jucer
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.filters
+
+# Build outputs
+Release/
+Debug/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE files
+*.ide
+*.workspace/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# JUCE modules (if not using JucePlugin)
+# This project uses JUCE, so the JuceLibraryCode should be handled appropriately
