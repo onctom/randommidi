@@ -6,6 +6,7 @@
 *.filters
 
 # Build outputs
+build/
 Release/
 Debug/
 *.exe
